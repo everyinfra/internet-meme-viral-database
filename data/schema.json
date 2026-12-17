@@ -1,0 +1,26 @@
+{
+  "repo": "internet-meme-viral-database",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "memegenerator.parquet",
+      "rows": 109526,
+      "bytes": 5044440,
+      "columns": [
+        {
+          "column": "\u0000",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column1",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column2",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
